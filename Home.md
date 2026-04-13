@@ -25,7 +25,7 @@ The system analyses images of transport environments (bus stops, tram stops, pla
 - [AI Model](AI-Model)
 - [DSAPT Mapping](DSAPT-Mapping)
 - [Sprint Documentation](Sprint-Documentation)
-- [Deployment / CI-CD](Deployment-CI-CD)
+- [Deployment / CI-CD](Deployment-CI‐CD)
 - [Contributors](Contributors)
 
 This project aims to develop a computer vision-based system to automatically assess the accessibility of public transport infrastructure.
